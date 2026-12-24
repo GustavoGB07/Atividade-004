@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlexStudio — Layout Responsivo com CSS Flexbox</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header surface">
+      <div class="logo">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+          <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+        </svg>
+        FlexStudio
+      </div>
+      <nav class="nav">
+        <a href="#recursos">Recursos</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero surface">
+        <div class="hero-text">
+          <h1>Layouts modernos usando apenas Flexbox</h1>
+          <p>
+            Construa páginas responsivas, alinhadas e organizadas dominando os eixos principal e cruzado, sem depender de Grid ou floats.
+          </p>
+          <div class="buttons">
+            <a href="#projetos" class="btn btn-primary">Ver Componentes</a>
+            <a href="#contato" class="btn btn-secondary">Falar Conosco</a>
+          </div>
+        </div>
+        <div class="hero-image box">
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="M2 10h20"></path>
+            <path d="M9 10v10"></path>
+          </svg>
+          <strong>Preview do Sistema</strong>
+          <span>Flexbox 100% responsivo</span>
+        </div>
+      </section>
+
+      <section class="strip" id="recursos">
+        <div class="strip-item box strip-1">
+          <strong>48+</strong>
+          <small>Componentes</small>
+        </div>
+        <div class="strip-item box strip-2">
+          <strong>100%</strong>
+          <small>Responsivo</small>
+        </div>
+        <div class="strip-item box strip-3">
+          <strong>0 KB</strong>
+          <small>JavaScript</small>
+        </div>
+        <div class="strip-item box strip-4">
+          <strong>Flex</strong>
+          <small>CSS Puro</small>
+        </div>
+      </section>
+
+      <section class="content surface" id="projetos">
+        <div class="content-header">
+          <h2>Estrutura Modular</h2>
+          <p>Sidebar elástica ao lado de linhas de cards independentes com Flexbox aninhado</p>
+        </div>
+
+        <div class="content-layout">
+          <aside class="sidebar box">
+            <div>
+              <h3>Sidebar Fixa</h3>
+              <p>Sem altura definida: cresce automaticamente graças ao <code>align-items: stretch</code>.</p>
+            </div>
+            <span class="sidebar-badge">200px · stretch</span>
+          </aside>
+
+          <div class="cards">
+            <div class="card-row">
+              <div class="card box c1">
+                <span class="card-title">Cabeçalho</span>
+                <span class="card-sub">space-between</span>
+              </div>
+              <div class="card box c2">
+                <span class="card-title">Hero</span>
+                <span class="card-sub">flex: 1 + gap</span>
+              </div>
+              <div class="card box c3">
+                <span class="card-title">Faixa</span>
+                <span class="card-sub">4 itens iguais</span>
+              </div>
+            </div>
+
+            <div class="card-row">
+              <div class="card box c4">
+                <span class="card-title">Coluna Dupla</span>
+                <span class="card-sub">50% cada com flex: 1</span>
+              </div>
+              <div class="card box c5">
+                <span class="card-title">Responsividade</span>
+                <span class="card-sub">@media &lt;= 700px</span>
+              </div>
+            </div>
+
+            <div class="wide-card box">
+              <span class="card-title">Card em Destaque (Largura Total)</span>
+              <span class="card-sub">Em uma coluna Flex, o stretch preenche automaticamente todo o eixo horizontal.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer surface" id="contato">
+      <div class="footer-col box">
+        <strong>Produto</strong>
+        <span>Recursos e Guia</span>
+      </div>
+      <div class="footer-col box">
+        <strong>Comunidade</strong>
+        <span>Fórum e Exemplos</span>
+      </div>
+      <div class="footer-col box">
+        <strong>Suporte</strong>
+        <span>Documentação CSS</span>
+      </div>
+      <div class="icons">
+        <a href="#" class="icon box" aria-label="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+          </svg>
+        </a>
+        <a href="#" class="icon box" aria-label="Compartilhar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+        </a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
